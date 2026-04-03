@@ -112,7 +112,7 @@ kotlinpoet = { module = "com.squareup:kotlinpoet", version = "2.2.0" }
 jsoup = { module = "org.jsoup:jsoup", version = "1.21.1" }
 kryo = { module = "com.esotericsoftware:kryo", version = "5.6.2" }
 zip4j = { module = "net.lingala.zip4j:zip4j", version = "2.11.5" }
-tradukisto = { module = "pl.allegro.finance:tradukisto", version = "4.1.0" }
+tradukisto = { module = "pl.allegro.finance:tradukisto", version = "4.3.3" }
 kaml = { module = "com.charleskorn.kaml:kaml", version = "0.82.0" }
 fastutil = { module = "it.unimi.dsi:fastutil", version = "8.5.16" }
 classgraph = { module = "io.github.classgraph:classgraph", version = "4.8.180" }
